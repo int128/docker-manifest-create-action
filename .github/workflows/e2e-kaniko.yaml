@@ -47,7 +47,7 @@ jobs:
           images: ghcr.io/${{ github.repository }}/e2e
           # avoid overwriting the latest tag because metadata-action does not add a suffix to it
           flavor: latest=false,suffix=-kaniko-amd64
-      - uses: int128/kaniko-action@e0d025ac32874fbd71d63fbfadf84aa87a8088f5 # v1.72.0
+      - uses: int128/kaniko-action@5375f3c42c963816579e4a688775f3b64403ddd1 # v1.73.0
         id: build
         with:
           push: true
